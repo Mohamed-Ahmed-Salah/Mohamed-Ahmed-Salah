@@ -1,99 +1,56 @@
-<h1 align="center"> Hi <img src="/assets/Hi.gif" width="29px">, I'm Mohamed 👨‍💻</h1>
-<h3 align="center">A passionate Mobile Application Developer</h3>
-
-## 🧐 Me
-
-- 💻 **Stack:** Flutter & SwiftUI for mobile, Java Spring Boot for backend.
-- 🔭 Currently working on a **[Clean Life App](https://apps.apple.com/sa/app/%D9%83%D9%84%D9%8A%D9%86-%D9%84%D8%A7%D9%8A%D9%81/id6762178871)**
-- 🌱 Learning **System Design, Cybersecurity & AWS**
-- 📫 Reach me at **mohamedA249@hotmail.com**
-- 🌐 **[Check out my portfolio](https://mohamed-ahmed-salah.github.io/portfolio/)**
-
----
-
-## 💡 About Me
-
-* 📱 I build **cross-platform and native mobile apps** — Flutter is my main speciality, SwiftUI when I need native features (Home Widget/Live Activity)
-* ⚙️ On the backend I work with **Java Spring Boot** and **ASP.NET** — REST APIs, auth, the whole thing
-* ☁️ Diving deeper into **AWS** and how to actually scale and deploy things properly
-* 🏗️ Interested in **System Design** — understanding how large systems are built and why
-* 🔐 Interested in **Cybersecurity** — especially around mobile and web security, OWASP Top 10
-* 🎯 I like building things end-to-end, from the app screen all the way down to the system behind it.
-
----
-
-## 🧰 Languages & Tools
- 
-<table width="320px">
-    <tbody>
-          <tr valign="top">
-            <td width="80px" align="center">
-            <span><strong>Flutter</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg">
-            </td>
-            <td width="80px" align="center">
-            <span><strong>Java</strong></span><br>
-            <img height="32px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-            </td>
-            <td width="80px" align="center">
-            <span><strong>Swift</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg">
-            </td>
-             <td width="80px" align="center">
-            <span><strong>Firebase</strong></span><br>
-            <img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg">
-            </td>
-        </tr>
-        <tr valign="top">
-             <td width="80px" align="center">
-            <span><strong>Dart</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg">
-            </td>
-            <td width="80px" align="center">
-            <span><strong>Spring</strong></span><br>
-            <img height="32" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/5ae90bfcbd7ab2f69809b094601f7975c32ae077/src/images/icons/BackendDevelopment/spring.svg">
-            </td>
-            <td width="80px" align="center">
-            <span><strong>JavaScript</strong></span><br>
-            <img height="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
-            </td>
-            <td width="80px" align="center">
-            <span><strong>React</strong></span><br>
-            <img height="32px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg">
-            </td>
-        </tr>
-<tr valign="top">
-             <td width="80px" align="center">
-            <span><strong>AWS</strong></span><br>
-            <img height="32px" src="https://img.icons8.com/?size=100&id=33039&format=png&color=000000">
-            </td>
-            <td width="80px" align="center">
-            <span><strong>.Net</strong></span><br>
-            <img height="32" src="https://img.icons8.com/color/48/net-framework.png">
-            </td>
-            <td width="80px" align="center">
-            <span><strong>C#</strong></span><br>
-            <img height="32px" src="https://img.icons8.com/?size=100&id=Fycm8TUhWmFU&format=png&color=000000">
-            </td>
-            <td width="80px" align="center">
-            <span><strong>Docker</strong></span><br>
-            <img height="32px" src="https://img.icons8.com/color/96/000000/docker.png">
-            </td>
-        </tr>
-    </tbody>
-</table>
-
----
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/mohamedahmd249" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="mohamedahmd249" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/mohamed-ahmed-972543208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohamed-ahmed-972543208" height="30" width="40" /></a>
-<a href="https://instagram.com/mohamed.ahmed.salah.a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mhamedsalah_" height="30" width="40" /></a>
+<p align="center">
+  <img src="assets/banner.svg" alt="Mohamed Ahmed: mobile engineer in Riyadh. Flutter, SwiftUI, Spring Boot, React." width="100%">
 </p>
 
----
+<p align="center">
+  <a href="https://mohamed-ahmed-salah.github.io/portfolio/"><img src="assets/chip-portfolio.svg" height="30" alt="View portfolio"></a>&nbsp;
+  <a href="https://linkedin.com/in/mohamed-ahmed-972543208"><img src="assets/chip-linkedin.svg" height="30" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:mohamedA249@hotmail.com"><img src="assets/chip-email.svg" height="30" alt="Email"></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mohamed-ahmed-salah&show_icons=true&locale=en&layout=compact" alt="mohamed-ahmed-salah" /></p>
-<br/>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mohamed-ahmed-salah&show_icons=true&locale=en" alt="mohamed-ahmed-salah" /></p>
+### `> shipped`
+
+<p align="center">
+  <img src="assets/stats.svg" width="600" alt="100K+ downloads on iOS and Android. 8+ apps shipped.">
+</p>
+
+<p align="center">
+  <a href="https://apps.apple.com/sa/app/id6762178871" title="Clean Life: home services booking"><img src="assets/app-cleanlife.svg" width="92" alt="Clean Life: home services booking" title="Clean Life: home services booking"></a>
+  <a href="https://apps.apple.com/sa/app/oriflame-sa/id6800407415" title="Oriflame SA: beauty shopping"><img src="assets/app-oriflame.svg" width="92" alt="Oriflame SA: beauty shopping" title="Oriflame SA: beauty shopping"></a>
+  <a href="https://apps.apple.com/sa/app/marcom-attend/id6756225584" title="Marcom Attend: attendance and HR"><img src="assets/app-marcom-attend.svg" width="92" alt="Marcom Attend: attendance and HR" title="Marcom Attend: attendance and HR"></a>
+  <a href="https://apps.apple.com/sa/app/esri-mena-user-conference-2026/id6754825295" title="Esri MENA UC: conference app"><img src="assets/app-esri.svg" width="92" alt="Esri MENA UC: conference app" title="Esri MENA UC: conference app"></a>
+  <a href="https://fushati.com/" title="Fushati: school canteen wallet"><img src="assets/app-fushati.svg" width="92" alt="Fushati: school canteen wallet" title="Fushati: school canteen wallet"></a>
+  <a href="https://saladbar.sa" title="SaladBar: meal subscriptions"><img src="assets/app-saladbar.svg" width="92" alt="SaladBar: meal subscriptions" title="SaladBar: meal subscriptions"></a>
+</p>
+
+<p align="center"><sub>Tap an app to open it in the store.</sub></p>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+### `> whoami`
+
+I build mobile apps from the first screen to the server behind them.
+
+- **Mobile:** Flutter is my main tool. I use SwiftUI when a feature must be native: Home Screen widgets and Live Activities.
+- **Backend:** Java Spring Boot and NestJS. REST APIs, auth and payments.
+- **Training:** system design, cybersecurity (OWASP Top 10) and AWS.
+
+### `> on-call`
+
+<p align="center">
+  <img src="assets/ops.svg" width="100%" alt="One incident from start to finish: a crash spike shows up in monitoring and logs, Claude Code finds and patches the cause, the fix goes through build, test and ship, and the crash-free rate recovers.">
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+### `> stack`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,swift,firebase&theme=dark" alt="Flutter, Dart, Swift, Firebase">
+  &nbsp;
+  <img src="https://skillicons.dev/icons?i=java,spring,nestjs&theme=dark" alt="Java, Spring, NestJS">
+  &nbsp;
+  <img src="https://skillicons.dev/icons?i=js,react,aws,docker,sentry,grafana&theme=dark" alt="JavaScript, React, AWS, Docker, Sentry, Grafana">
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="">
